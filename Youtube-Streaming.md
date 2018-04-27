@@ -3,7 +3,8 @@ These steps were documented weeks after the event, which is cumbersome.  Hopeful
 Log in as the appropriate account, 
 go to the Creator Studio Dashboard at https://www.youtube.com/dashboard
 
-On the left sidebar, you will see **Live Steaming**. Click on it.
+On the left sidebar, click **Live Steaming**.
+https://www.youtube.com/live_dashboard
 
 Create a _camera_. This is Youtube's term for a video source, which for most people is a camera.  For us it will be a video mixer called Voctomix.
 
